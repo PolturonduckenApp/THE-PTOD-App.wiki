@@ -1,1 +1,1 @@
-Brought to you by ™Polturonducken Inc.
+Brought to you by Polturonducken® Inc.
