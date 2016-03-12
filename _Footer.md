@@ -1,1 +1,1 @@
-Brought to you by Polturonducken Developers
+Brought to you by the Polturonducken Developers
