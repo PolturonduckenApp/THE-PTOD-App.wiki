@@ -5,3 +5,7 @@ Their preparations were going smoothly and on the verge of completion when disas
 --- **THE VIET CONG**   ---
 
 Orangutan Thunder is the story of what happened next.
+
+**Orangutan Battleground:**
+![Picture of Orangutaratt](https://upload.wikimedia.org/wikipedia/commons/b/bf/GreatWallChinaTourism.jpeg)
+
