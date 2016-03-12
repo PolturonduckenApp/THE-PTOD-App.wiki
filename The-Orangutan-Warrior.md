@@ -1,0 +1,1 @@
+![Picture of Orangutan Warrior](https://cloud.githubusercontent.com/assets/17730200/13719808/819058d4-e7c9-11e5-87ad-1f3a7f136684.png)
