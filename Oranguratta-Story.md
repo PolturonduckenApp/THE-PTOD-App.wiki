@@ -5,4 +5,3 @@ Their preparations were going smoothly and on the verge of completion when disas
 --- **THE VIET CONG**   ---
 
 Orangutan Thunder is the story of what happened next.
-![Orangutan Warrior](https://cloud.githubusercontent.com/assets/17730200/13719808/819058d4-e7c9-11e5-87ad-1f3a7f136684.png)
