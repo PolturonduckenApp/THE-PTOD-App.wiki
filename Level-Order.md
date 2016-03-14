@@ -1,6 +1,6 @@
 This is a list showing which continent that the Orangutans must free from the Viet Cong in each level. (see [Oranguratta Geography](https://github.com/PolturonduckenApp/THE-PTOD-App/wiki/Oranguratta-Geography) for map)
 
-Level 1: Kkkyut
+Level 1: Kkyut
 
 Level 2: Polfijord
 
