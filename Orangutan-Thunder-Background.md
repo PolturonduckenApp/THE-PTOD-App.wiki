@@ -2,7 +2,7 @@ In the year %3#0 (equivalent to 2032 in our dimension), the high council of elde
 
 Their preparations were going smoothly and on the verge of completion when disaster hit in Kkjuy:
 
---- **THE VIET CONG**   ---
+--- **THE SOLDIERS**   ---
 
 Orangutan Thunder is the story of what happened next.
 
