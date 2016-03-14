@@ -1,0 +1,8 @@
+## Andrew Turley's User Page
+#### Background Info
+Hello everybody, my name is Andrew Turley, aka [CounterfeitLlama](https://github.com/CounterfeitLlama). I am a high school student currently attending school in Massachusetts. I have two brothers, both in college, as a freshman and senior. I currently know three programming languages: Java, learned at school; RobotC, for our VEX robotics team; Swift, for app development; and I am also learning Python. I know Java the best as I have been learning it for two years, while the other languages have been self-taught. I have already developed one application, with Swift, that is on the App Store, called [Sailboat Shenanigans](https://itunes.apple.com/us/app/sailboat-shenanigans/id983038314?ls=1&mt=8). Unfortunately, I cannot update it anymore due to some weird bug in the graphics app that I used. Eventually, I will probably revive it from scratch when I have time.
+
+Alongside programming and robotics, I also somehow find the time to do sports. In the fall, I run cross-country for my school. In the winter, I ski in Montana during the winter break. I am also a coxswain for crew in the spring. However, my favorite sport is small boat racing in the summer. I have been doing this since I was eight, and I am a Junior Instructor, teaching the beginners in the morning and racing in the afternoon.
+
+#### Contributions to App
+In this app, I have done the bulk of the programming so far. However, I hope that this is only **TEMPORARY**, due to both of the other two team members not having a working IDE to produce code. One of them uses Windows, *ugh*, and the other has too low of a OS X level. At this point, I set up the base physics, etc., as the app has just begun.
